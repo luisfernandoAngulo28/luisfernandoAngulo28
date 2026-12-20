@@ -93,7 +93,7 @@
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | **[CASE Tool — Generador de Backend desde UML (con IA)](https://github.com/luisfernandoAngulo28/generador_diagrama_clases_uml)** | Herramienta web que diseña diagramas de clases UML y genera un backend automáticamente; incluye un asistente de IA (chat, voz y foto → diagrama) con la API de Gemini. | NestJS · PostgreSQL · React + Vite · Socket.IO · Gemini |
-| **[PianoVision — Plataforma de Aprendizaje de Piano](https://github.com/luisfernandoAngulo28/ProyectoSW1Piano)** | Plataforma full stack con API, panel web y app móvil: lecciones, rankings y red social. | FastAPI · PostgreSQL · Angular · Flutter · CI/CD |
+| **[Fresh Coffee — Gestión de Quiosco de Cafetería](https://github.com/luisfernandoAngulo28/fresh-coffee-management-system)** | Sistema web full-stack para una cafetería: pedidos por categoría, gestión de mesas, pagos y panel de administración con monitoreo en tiempo real y estadísticas. | ASP.NET Core 8 · C# · React 18 + Vite · PostgreSQL · Tailwind |
 | **[ERP Serverless con Asistente de Voz (IA/NLP)](https://github.com/luisfernandoAngulo28/erp-serverless)** | API serverless para inventario, ventas y compras, con control por roles y un asistente de voz con IA. | AWS Lambda · API Gateway · RDS · Cognito · Flutter |
 
 ---
