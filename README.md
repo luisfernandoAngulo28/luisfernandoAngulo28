@@ -95,6 +95,9 @@
 | **[CASE Tool — Generador de Backend desde UML (con IA)](https://github.com/luisfernandoAngulo28/generador_diagrama_clases_uml)** | Herramienta web que diseña diagramas de clases UML y genera un backend automáticamente; incluye un asistente de IA (chat, voz y foto → diagrama) con la API de Gemini. | NestJS · PostgreSQL · React + Vite · Socket.IO · Gemini |
 | **[Fresh Coffee — Gestión de Quiosco de Cafetería](https://github.com/luisfernandoAngulo28/fresh-coffee-management-system)** | Sistema web full-stack para una cafetería: pedidos por categoría, gestión de mesas, pagos y panel de administración con monitoreo en tiempo real y estadísticas. | ASP.NET Core 8 · C# · React 18 + Vite · PostgreSQL · Tailwind |
 | **[ERP Serverless con Asistente de Voz (IA/NLP)](https://github.com/luisfernandoAngulo28/erp-serverless)** | API serverless para inventario, ventas y compras, con control por roles y un asistente de voz con IA. | AWS Lambda · API Gateway · RDS · Cognito · Flutter |
+| **[Musiq — Agente de IA identificador de canciones](https://github.com/luisfernandoAngulo28/Proyecto-Final-Topicos-musiq-agente)** | Agente de IA que identifica canciones en español a partir de un fragmento de letra, con pipeline de NLP (TF-IDF, n-gramas), clasificador y patrones agénticos. | Python · FastAPI · React + Vite · PostgreSQL · NLP |
+| **[MelodyPath — Aprendizaje Musical con IA](https://github.com/luisfernandoAngulo28/ProyectoSW1MelodyPath)** | Plataforma gamificada para aprender música con IA: lecciones, seguimiento de progreso y panel de administración (proyecto en equipo, rol Developer). | Next.js 14 · React · TypeScript · Python · IA |
+| **[Ecommerce Mobile — Backend & App](https://github.com/luisfernandoAngulo28/Ecommerce_Mobile)** | API REST para una app de ecommerce móvil: autenticación JWT, catálogo, pagos con MercadoPago y almacenamiento de imágenes. | NestJS · TypeORM · PostgreSQL · Flutter · MercadoPago |
 
 ---
 
